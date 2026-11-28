@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Car Driver Dubai (Hourly & On-Demand) | Royal Safe Drive</title>
+  <meta name="description" content="Hire a professional RTA-licensed car driver in Dubai by the hour (AED 45/hr), full day (AED 550), or single trip (AED 80). Available 24/7.">
+  <link rel="icon" type="image/png" href="assets/rd_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css?v=7.0">
+</head>
+<body class="bg-[#F8F9FA] text-[#111111] antialiased">
+  <div id="scrollProgress" class="scroll-progress-bar"></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-[#111111] text-white text-xs py-2 px-4 border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="font-medium tracking-wide">Dubai 24/7 Safe Driver Dispatch · 100% RTA Certified Chauffeurs</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-5 text-neutral-300">
+        <span id="dubaiClock" class="text-neutral-400 font-medium tracking-wide">Dubai · GST</span>
+        <span class="text-neutral-700">|</span>
+        <span>Ontario Tower, Business Bay</span>
+        <a href="tel:+971503308757" class="text-white hover:text-[#E11D2A] transition font-semibold">+971 50 330 87 57</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-glass sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/rd_logo.png" alt="Royal Safe Drive" class="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+        <div class="flex flex-col">
+          <span class="font-heading font-black text-xl tracking-tight text-[#E11D2A] leading-none">ROYAL</span>
+          <span class="font-heading font-extrabold text-[11px] tracking-widest text-[#111111] mt-0.5">SAFE DRIVE</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-[#4A4D54]">
+        <a href="index.html" class="hover:text-[#E11D2A] transition">Home</a>
+        <a href="monthly-chauffeur.html" class="hover:text-[#E11D2A] transition">Monthly</a>
+        <a href="after-party.html" class="hover:text-[#E11D2A] transition">After Party</a>
+        <a href="car-driver.html" class="hover:text-[#E11D2A] transition">Car Driver</a>
+        <a href="intercity.html" class="hover:text-[#E11D2A] transition">Intercity</a>
+        <a href="airport-transfer.html" class="hover:text-[#E11D2A] transition">Airport</a>
+        <a href="school-pickup.html" class="hover:text-[#E11D2A] transition">School</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <button id="themeToggleBtn" type="button" aria-label="Toggle Obsidian Night Mode" class="w-9 h-9 rounded-full border border-neutral-200 flex items-center justify-center text-neutral-600 hover:border-[#E11D2A] hover:text-[#E11D2A] transition cursor-pointer">
+          <svg id="iconMoon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          <svg id="iconSun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </button>
+        <a href="tel:+971503308757" class="btn-pill btn-pill-outline-dark text-xs">
+          <span>+971 50 330 87 57</span>
+        </a>
+        <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-whatsapp text-xs">
+          <span>WhatsApp Dispatch</span>
+        </a>
+      </div>
+
+      <div class="lg:hidden flex items-center gap-2">
+        <button id="themeToggleMobile" type="button" aria-label="Toggle Obsidian Night Mode" class="p-2 text-neutral-700 rounded-lg hover:bg-neutral-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </button>
+        <a href="index.html" class="text-xs font-bold px-3 py-1.5 rounded-full border border-neutral-200 text-neutral-700">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Service Detail Hero -->
+  <section class="hero-ambient-aura max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20 pb-14 text-center">
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-neutral-200/90 shadow-xs text-xs font-bold text-[#E11D2A] mb-6">
+      <span>ON-DEMAND & HOURLY CHAUFFEUR</span>
+      <span class="text-neutral-300">·</span>
+      <span class="text-[#111111]">From AED 45 / Hour</span>
+    </div>
+
+    <h1 class="font-heading font-extrabold text-4xl sm:text-6xl text-[#111111] tracking-tight leading-[1.08] mb-6">
+      Personal <span class="font-editorial text-[#E11D2A] font-semibold">Car Driver</span> On-Demand.
+    </h1>
+
+    <p class="text-lg sm:text-xl text-neutral-600 max-w-2xl mx-auto leading-relaxed mb-10">
+      Whether you need a single point-to-point transfer, a full day of executive meetings, or RTA vehicle passing assistance, our chauffeurs pilot your car with white-glove precision.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-whatsapp text-base py-4 px-9 shadow-lg w-full sm:w-auto">
+        <span>Book via WhatsApp Now</span>
+      </a>
+      <a href="tel:+971503308757" class="btn-pill btn-pill-outline-dark text-base py-4 px-8 w-full sm:w-auto">
+        <span>Call: +971 50 330 87 57</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="hairline-divider"></div></div>
+
+  <!-- Packages & Rates -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+    <div class="text-center mb-12">
+      <span class="kicker text-[#E11D2A] mb-2">TRANSPARENT PACKAGES</span>
+      <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-[#111111]">
+        Rates &amp; <span class="font-editorial text-[#E11D2A] font-semibold">Service</span> Tiers
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <div class="bg-white border border-neutral-200/80 rounded-[24px] p-7 shadow-xs flex flex-col justify-between hover:border-[#E11D2A] transition">
+        <div>
+          <span class="font-heading font-extrabold text-xl text-[#111111] block mb-2">Hourly Standby Chauffeur</span>
+          <span class="font-heading font-black text-2xl text-[#E11D2A] block mb-4">AED 45 / hr</span>
+          <p class="text-sm text-neutral-600 leading-relaxed">Minimum 4 hours · Driver waits on continuous standby between meetings & shopping</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-neutral-100">
+          <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-outline-red w-full text-xs font-bold">
+            <span>Select &amp; Book on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-[24px] p-7 shadow-xs flex flex-col justify-between hover:border-[#E11D2A] transition">
+        <div>
+          <span class="font-heading font-extrabold text-xl text-[#111111] block mb-2">Full-Day Chauffeur (10 Hrs)</span>
+          <span class="font-heading font-black text-2xl text-[#E11D2A] block mb-4">AED 550 / day</span>
+          <p class="text-sm text-neutral-600 leading-relaxed">All-day personal driver for executives, families & visiting VIP guests</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-neutral-100">
+          <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-outline-red w-full text-xs font-bold">
+            <span>Select &amp; Book on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-[24px] p-7 shadow-xs flex flex-col justify-between hover:border-[#E11D2A] transition">
+        <div>
+          <span class="font-heading font-extrabold text-xl text-[#111111] block mb-2">RTA Passing & Garage Drop</span>
+          <span class="font-heading font-black text-2xl text-[#E11D2A] block mb-4">AED 150</span>
+          <p class="text-sm text-neutral-600 leading-relaxed">Door-to-door vehicle inspection, Tasjeel passing, detailing or agency servicing</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-neutral-100">
+          <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-outline-red w-full text-xs font-bold">
+            <span>Select &amp; Book on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="hairline-divider"></div></div>
+
+  <!-- Full Inclusions & Guarantees -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+    <div class="text-center mb-12">
+      <span class="kicker text-[#E11D2A] mb-2">WHITE-GLOVE STANDARDS</span>
+      <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-[#111111]">
+        What Is <span class="font-editorial text-[#E11D2A] font-semibold">Included</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">Flexible Hourly Extensions</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Easily extend your standby hours directly via WhatsApp Dispatch.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">Point-to-Point Convenience</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Single-trip transfers anywhere in Dubai starting at just AED 80.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">Hospital & VIP Appointments</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Patient, courteous assistance for medical visits and family errands.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">Master Route Knowledge</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Seamless navigation across Sheikh Zayed Road, Al Khail & DIFC.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">Instant Card & Apple Pay</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Pay effortlessly via Visa, Mastercard, AMEX, Apple Pay, Tabby or Cash.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-neutral-200/80 rounded-2xl p-6 shadow-xs flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-full bg-red-50 text-[#E11D2A] flex items-center justify-center shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm text-[#111111]">100% RTA Licensed</h4>
+          <p class="text-xs text-neutral-500 mt-1 leading-relaxed">Government-vetted drivers with clean UAE driving records.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coverage Areas -->
+    <div class="mt-12 bg-white border border-neutral-200/80 rounded-[24px] p-6 sm:p-8 text-center shadow-xs">
+      <span class="kicker text-[#E11D2A] mb-2">COVERAGE ZONES</span>
+      <p class="font-heading font-semibold text-base sm:text-lg text-[#111111]">Business Bay · DIFC · Dubai Hills · Mall of the Emirates · Dubai Mall · Jumeirah · Al Barsha · Mirdif</p>
+    </div>
+  </section>
+
+  <!-- Explore Other Services -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <div class="bg-white border border-neutral-200/80 rounded-[28px] p-8 shadow-xs text-center">
+      <span class="kicker text-[#E11D2A] mb-3">EXPLORE ALL SERVICES</span>
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-2">
+        <a href="monthly-chauffeur.html" class="venue-dispatch-chip">Monthly Chauffeur</a>
+        <a href="after-party.html" class="venue-dispatch-chip">After Party</a>
+        <a href="car-driver.html" class="venue-dispatch-chip">Car Driver</a>
+        <a href="intercity.html" class="venue-dispatch-chip">Intercity</a>
+        <a href="airport-transfer.html" class="venue-dispatch-chip">Airport Transfer</a>
+        <a href="school-pickup.html" class="venue-dispatch-chip">School Pickup</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#111111] text-white pt-14 pb-24 sm:pb-12 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
+      <div class="flex items-center gap-3">
+        <img src="assets/rd_logo.png" alt="Royal Safe Drive" class="h-8 w-auto">
+        <span>&copy; 2026 Royal Safe Drive Dubai · Ontario Tower - C1701, Business Bay</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-white transition">Back to Home</a>
+        <a href="tel:+971503308757" class="text-white font-semibold hover:text-[#E11D2A]">+971 50 330 87 57</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:+971503308757" class="btn-pill btn-pill-outline-dark flex-1 py-3 text-xs font-bold">
+      <span>Call +971 50 330 87 57</span>
+    </a>
+    <a href="https://wa.me/971503308757?text=Hello%20Royal%20Safe%20Drive%2C%20I%20would%20like%20to%20book%20an%20On-Demand%20or%20Hourly%20Car%20Driver." target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-whatsapp flex-1 py-3 text-xs font-bold">
+      <span>Book on WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="js/app.js?v=7.0"></script>
+</body>
+</html>
